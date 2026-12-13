@@ -383,6 +383,10 @@ class _NameOnboardingPageState extends State<NameOnboardingPage> {
                   ),
                 ),
               ],
+
+
+
+
             ),
           ),
           if (error.isNotEmpty)
